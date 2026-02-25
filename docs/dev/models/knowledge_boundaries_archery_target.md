@@ -1,10 +1,13 @@
 # TLDR: Knowledge Boundaries — The Archery Target Model
 
-- Finite knowledge has a concentric geometry: nested rings encode constraints that delimit what is excluded, admissible, and (functionally) inevitable.
-- Boundaries are thresholds with ambiguity: crossing a ring makes outcomes not just conceivable (P > 0) but decision‑inevitable given a policy threshold (P ≥ 1 − ε).
-- Error vs. accuracy decomposes cleanly: bias = center shift; spread = ring thickness; accuracy = proximity to the bullseye; resolution = boundary width.
-- Probabilistic certainty without metaphysical identity: thresholds yield action‑level certainty while preserving apophatic limits and avoiding claims of exhaustive knowledge.
-- Realism without extremes: intersubjective invariants fix the ring structure up to isomorphism (anti‑solipsism); policy‑conditional inevitability avoids mechanical determinism.
+- Problem: Action needs certainty under finite resolution; language drifts between ontological absolutes and scoped reliabilities.
+- Thesis: Model knowledge as concentric rings with ambiguous boundaries; thresholds convert admissible into functionally inevitable within declared scope and ε.
+- Claims:
+  - Geometry of constraints: outside/boundary/inside rings; bullseye as a regulative ideal.
+  - Thresholds + nines: define Region‑of‑Acceptance R(ε) and Minimum Resolvable Region (MRR); inevitability is policy‑conditional, not metaphysical.
+  - Error calculus: bias vs. spread; calibration tightens resolution while preserving an apophatic remainder.
+- Anchor example: Microscopy — a pathogen “appears” only after visibility and discriminability thresholds; calibrated protocols make action inevitable for the lab.
+- Implication: Adopt scope signatures, thresholds, and deferral to couple action‑certainty to calibrated reliability without metaphysical overreach.
 
 ---
 
@@ -17,7 +20,16 @@ We seek a model of knowledge that:
 - Renders apophaticism and ineffability real (not rhetorical), as structurally necessary features of finite knowing.
 - Avoids two traps: solipsistic idealism (mind‑only reality) and deterministic mechanical materialism (totalizing certainty).
 
-We propose a geometric metaphor: a classical archery target. Concentric rings encode levels of discriminability under finite constraints. Boundaries carry intrinsic ambiguity (“on the line”). Crossing a boundary transforms an outcome from inconceivable/impossible to conceivable and, beyond a decision threshold, functionally inevitable. This functional inevitability yields resolvability, accuracy, and high‑probability action, without asserting perfect existential equivalence or complete knowledge.
+## Key Terms and Scope Signature
+
+- Scope signature: minimal tuple to evaluate truth/action — domain, conditions, horizon, quantification.
+- Nines / horizon: target reliability across a decision horizon (e.g., 0.999 over a month of operations).
+- Threshold(s): decision cut(s) that turn admissible into action; include a deferral zone for boundary cases.
+- ε (epsilon tolerance): tolerated risk per decision or per ring; chosen by policy and cost/utility.
+- Rings (formal): nested constraint regions R0 ⊇ R1 ⊇ … ⊇ Rn with boundary thickness τk capturing finite resolution.
+- Bullseye and center: inner acceptable region has real thickness (bullseye); the ideal center c is regulative, not directly observable.
+- Minimum Resolvable Region (MRR): smallest credible/usable region given scope, reliability target, and operational limits; sets bullseye thickness.
+- Region‑of‑Acceptance R(ε): set of states/actions acceptable given thresholds/ε and nines across the horizon; boundary cases are deferred/escalated.
 
 ## The Target Model
 
@@ -46,6 +58,16 @@ Examples
 
 ---
 
+# Epistemic Phase Transitions
+
+- Visibility: resolution/SNR passes a limit H_v → phenomena become detectable.
+- Discriminability: features separate at H_d → categories stabilize; false conflations drop.
+- Actionability: calibrated belief passes threshold at H_a → alternatives fall below ε across horizon; “functional inevitability.”
+- Bullseye dynamics: new capability often thickens the inner region (novel error), then thinning via calibration and error‑budgeting.
+- Policy loop: detect → escalate → recalibrate thresholds/ε and error budgets → redeploy.
+
+---
+
 # Error, Accuracy, and Resolution
 
 - Radial error: e(x) = ||x − c|| (distance from the bullseye).
@@ -66,23 +88,28 @@ Examples
 - A4. Calibration: observations update boundary location and width (τk) and center estimate ĉ via proper scoring/calibration procedures (e.g., Brier, log score; reliability diagrams).
 - A5. Error decomposition: total error decomposes into bias (||ĉ − c||) and spread (expected radial variance). Resolution limits cap achievable accuracy at each k.
 - A6. Intersubjective invariance: for competent observers/instruments satisfying shared constraints, the ring structure is invariant up to isomorphism (stable under lawful transformations).
-
-Appendix (logic): Boundary cases can be modeled via three‑valued logics (e.g., Kleene K3, Łukasiewicz) to treat μ = 1/2 as designated “undetermined,” preserving reasoned inference without collapsing into bivalence.
-
----
-
-# Apophaticism and Ineffability as Real
-
-- The bullseye c is a regulative attractor: we asymptotically approach it via narrowing τk and improving ĉ, but never exhaustively capture it.
-- Via negativa: progress by eliminating impossibilities (carving from outside‑in) and constraining admissible structure, rather than fully “saying” the essence.
-- Ineffability is not anti‑realism; it is the structural remainder of finite resolution—what remains beyond current rings while guiding inquiry.
+- A7. Region‑of‑Acceptance R(ε): for a decision tied to ring k and horizon H, act within R(ε)k when P(H | data, model) ≥ 1 − εk, aggregated appropriately across H; the boundary (μ = 1/2) defines a deferral/escalation zone.
+- A8. Minimum Resolvable Region (MRR): the minimal region around c required to achieve the target nines under operational limits; bullseye thickness ≈ diameter(MRR). Calibration may shrink MRR but it is bounded below by instrument/model limits.
 
 ---
 
-# Avoiding Solipsism and Mechanical Determinism
+# Constraints and Non‑Goals
 
-- Anti‑solipsism: intersubjective invariants. Independent lines of evidence and calibration converge on homologous ring structures; shared constraints yield stable isomorphisms across observers.
-- Anti‑determinism: inevitability is policy‑conditional and model‑indexed. Thresholds, utilities, and costs shape εk. The world is law‑governed, but action‑certainty arises from thresholds, not metaphysical predestination.
+- Not claiming metaphysical identity or exhaustive knowledge.
+- Not endorsing solipsistic idealism or deterministic mechanical materialism.
+- Inevitability is decision‑theoretic/policy‑conditional, not ontological predestination.
+
+---
+
+# Practice Protocol and Diagnostics
+
+- Freeze order and scope: separate order of being (logos, ordo essendi) from order of knowing (policy, ordo cognoscendi); declare scope signature up front.
+- Declare MRR and R(ε); set thresholds/ε, safety buffers, and an error budget; calibrate; monitor drift; escalate on boundary (μ = 1/2).
+- Diagnostics
+  - Order test: “Is this about what is (logos) or about our grasp (policy)?”
+  - Scope signature test: demand domain, conditions, horizon, quantification.
+  - Quantifier‑shift test: track slides between exists/usually/always/never.
+  - Motte‑and‑Bailey of certainty: detect retreat to weak scope with strong rhetoric.
 
 ---
 
@@ -101,6 +128,17 @@ Appendix (logic): Boundary cases can be modeled via three‑valued logics (e.g.,
 - Engineering: specification tolerances as rings; pass/fail vs. margin zones (“boundary”) in QA.
 - Policy: evidence thresholds for interventions; risk‑based εk selection.
 - AI/ML: probability calibration, abstention/deferral in the boundary, OOD rejection as “outside.”
+- Microscopy/pathogens: visibility and discriminability thresholds move pathogens from “outside” to “inside”; calibrated SOPs make action inevitable; boundary cases trigger deferral.
+- Thermodynamic analogy: phase change as threshold behavior (e.g., freezing) illuminates visibility/discriminability/actionability transitions without implying ontological discreteness.
+
+---
+
+# Micro‑Lexicon and Claim Templates
+
+- “X is true” → “Within [scope signature], X holds with ≥ [nines] reliability; boundary cases handled by [deferral/escalation].”
+- “Always/Never” → “Across horizon H, with ≥ [nines] reliability within scope S.”
+- “On target/Bullseye” → “Inside MRR with margin ≥ safety buffer; boundary cases deferred or escalated.”
+- “Precision” → “Diameter of MRR; decreases with information; bounded below by operational limits.”
 
 ---
 
