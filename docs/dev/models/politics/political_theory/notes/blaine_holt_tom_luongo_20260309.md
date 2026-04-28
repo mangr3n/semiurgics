@@ -1,0 +1,11 @@
+  -  Countries have interests, not alliances.
+  -  Red ants and black ants in a jar - they war with each other.  Modern designed states in various parts of the globe are that.
+  -  Third and 4th Opium Wars.
+  - Not enough room in the news cycle to know that the US went after cartels in ecuador, columbia, and bolivia last week.
+  - Turkey goes next?
+  - Cuba looks more likely.  
+  - The massive network, the eternal war...  "It's too big, it's too complex" - instead why not "punch the bitch in the mouth."
+  - Shit stirrers...
+  - Go right to the source causing the problems.
+  - Rene Girard style mimetic collapse.
+  
