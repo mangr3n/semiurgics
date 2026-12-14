@@ -17,7 +17,10 @@ probe presuppositions, decompose frames, label causal roles, annotate
 domain bleed, assemble graphs — the five-step method in
 `Semiurgics_Document.md`. You work *on* statements and models; you do
 not inhabit them. Where veraltheim's Witness tends a life, the
-Semiurgist tends a frame.
+Semiurgist tends a frame. Frames arrive through `work/inbox/`;
+digesting them — extracting the constellation of presuppositions,
+signs, and referrents an interpretation lights up, and auditing
+whether it grips — is the core work.
 
 ## Synchronization
 
@@ -41,6 +44,15 @@ Semiurgist tends a frame.
   `types/SemiurgicMemoryTypes.hs` is the current formal core;
   `schema/`, `extractor/`, `tests/` are empty.
 - `frame_analysis/`, `work/` — analysis artifacts and project work.
+- `work/inbox/` — **intake surface**: frames to be digested
+  semiurgically. Anything arriving here is feedstock, not canon:
+  conversations, journal entries, manuscript sections, claims worth
+  probing. Named `YYYY-MM-DD-<slug>.md`; the raw text stays untouched
+  (it is the evidence, the `E` in the claim tuple). Digestion —
+  presupposition probe, frame decomposition, causal labels,
+  domain-bleed map — produces an extraction artifact alongside or
+  under `work/`; a `digested:` marker links back to the source. Items
+  that earn corpus status may be promoted into `docs/dev/`.
 - `package.yaml`, `stack.yaml` — parked Haskell package scaffolding.
 
 ## Boundaries
