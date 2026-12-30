@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Write(**)",
+      "Exec(git)",
+      "Exec(ls)",
+      "Exec(cat)",
+      "Exec(mkdir)",
+      "Exec(head)",
+      "Exec(tail)"
+    ],
+    "deny": [
+      "Exec(rm)",
+      "Exec(sudo)",
+      "Write(.env*)"
+    ]
+  }
+}

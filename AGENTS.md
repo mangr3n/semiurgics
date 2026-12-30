@@ -75,3 +75,13 @@ whether it grips — is the core work.
   `status: open`, mark the mail `blocked-by: steward` + `question: <file>`,
   commit+push, exit. Steward answers by editing `status: answered` +
   `answer:`; triage flips the mail back to `ready`.
+
+## Cyclical duties
+
+Declared in `.agent/schedule`; runs recorded in `.agent/ledger.md`
+(see the `cycles` skill for the contract).
+
+- `inbox-triage` (hourly) — mailbox check-on-entry on this repo's
+  `.agent/inbox/`: claim `new` mail, work `ready` mail, flip resolved
+  blockers back to `ready`, mark `blocked` with `blocked-by:` when a
+  task can't proceed.

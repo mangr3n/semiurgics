@@ -1,0 +1,3 @@
+# .agent/schedule — cyclical duties
+# <duty-name> <interval> [day] [HH:MM]
+inbox-triage hourly 00:00
