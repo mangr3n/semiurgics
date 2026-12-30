@@ -66,3 +66,12 @@ whether it grips — is the core work.
 - No `STATUS.md` contract exists yet; hearthkeeper's registry is the
   current oversight surface. If a status habit proves useful, propose
   it rather than inventing silently.
+
+## Async decisions
+
+- `.agent/questions/` is the steward-addressed decision channel (mailbox
+  skill §1b; spec `hearthkeeper/docs/superpowers/specs/2026-12-29-async-decision-channel-design.md`).
+  When blocked on the steward: write `YYYY-MM-DD-<slug>.md` with
+  `status: open`, mark the mail `blocked-by: steward` + `question: <file>`,
+  commit+push, exit. Steward answers by editing `status: answered` +
+  `answer:`; triage flips the mail back to `ready`.
