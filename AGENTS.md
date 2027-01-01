@@ -38,8 +38,9 @@ whether it grips — is the core work.
 - `docs/dev/models/` — theory corpus (harmony, ontology of relations,
   aristotelian metaphysics, political theory).
 - `docs/dev/` — working manuscripts and critique workbooks.
-- `src/` — formal representations (Haskell; Austrian economics types,
-  category-theory study notes).
+- `src/` — semiurgic notation written in Haskell (Austrian economics
+  types, category-theory study notes). Not a software project; see
+  "Haskell is notation" below.
 - `semiurgic_memory/` — scaffold for the semiurgic memory system:
   `types/SemiurgicMemoryTypes.hs` is the current formal core;
   `schema/`, `extractor/`, `tests/` are empty.
@@ -53,7 +54,18 @@ whether it grips — is the core work.
   domain-bleed map — produces an extraction artifact alongside or
   under `work/`; a `digested:` marker links back to the source. Items
   that earn corpus status may be promoted into `docs/dev/`.
-- `package.yaml`, `stack.yaml` — parked Haskell package scaffolding.
+
+## Haskell is notation, not a build target
+
+`.hs` files here are semiurgic formalism — the type system is the writing
+medium for categories, claims, scopes, and relations. Judge them on
+whether they express the domain faithfully and succinctly, not on whether
+they compile, ship, or pass suites. A typechecker (`ghc -fno-code`,
+warnings on) is an optional rigor instrument when a toolchain is present:
+occurs-check catches circularity, exhaustiveness warnings catch frame
+gaps, unused-bindings warnings catch dead premises. No package scaffolding
+is maintained (`package.yaml`/`stack.yaml` removed 2026-12-31 — they
+implied a build target that doesn't exist).
 
 ## Boundaries
 
